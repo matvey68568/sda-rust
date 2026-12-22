@@ -1,0 +1,24 @@
+# Rust build output
+/target
+**/target
+
+# Build artefacts shipped separately
+*.pdb
+*.d
+*.rlib
+*.rmeta
+
+# Release archives (published as GitHub release assets, not in the tree)
+*.zip
+
+# maFiles / account secrets must never be committed
+maFiles/
+*.maFile
+manifest.json
+
+# Editor / OS noise
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+desktop.ini

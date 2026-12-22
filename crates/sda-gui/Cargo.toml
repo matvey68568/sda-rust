@@ -1,0 +1,22 @@
+[package]
+name = "sda-gui"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Desktop GUI for Steam Desktop Authenticator (Rust port)"
+
+[[bin]]
+name = "sda-gui"
+path = "src/main.rs"
+
+[build-dependencies]
+winres = "0.1.12"
+
+[dependencies]
+steam-auth.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+eframe = "0.31"
+egui = "0.31"
+rfd = "0.15"
+image = { version = "0.25", default-features = false, features = ["png"] }
